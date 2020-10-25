@@ -1,3 +1,3 @@
-You can contact us at discord. [https://discord.io/ThePrehistoricParkMod](If you found any bugs.)
+You can contact us at discord. If you found any bugs, or if you wanna be part of The historic park mod [Official Discord server](https://discord.io/ThePrehistoricParkMod)
 
-or submit to our [https://github.com/ThePrehistoricParkMod/Community/issues](Issues tracker.)
+or submit to our [Issues tracker.](https://github.com/ThePrehistoricParkMod/Community/issues)
